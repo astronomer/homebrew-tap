@@ -5,22 +5,22 @@
 class Astro < Formula
   desc "To build and run Airflow Dags locally via docker-compose and deploy Dags to Astronomer-managed Airflow clusters and interact with the Astronomer API."
   homepage "https://astronomer.io"
-  version "1.47.0"
+  version "1.48.1"
 
   depends_on "podman" => :recommended if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_darwin_amd64.tar.gz"
-      sha256 "c308af013a2665bfce73eccb398a1704cb277249794296fd80ff24278eb59ee3"
+      url "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_darwin_amd64.tar.gz"
+      sha256 "624e36d7933a4f9af19d1d3cd53e2d22913f2466a45d4d78e7e2dcf8b82f84f1"
 
       define_method(:install) do
         bin.install "astro"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_darwin_arm64.tar.gz"
-      sha256 "61d78574820e1e6844842bdfb244ffd3375ddbb9ffc52e7e56317ef4c6b66ef2"
+      url "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_darwin_arm64.tar.gz"
+      sha256 "d3ea43cd983929b1d628ded223d52b0be17dd90a57505514edf01203983394e2"
 
       define_method(:install) do
         bin.install "astro"
@@ -30,15 +30,15 @@ class Astro < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_linux_amd64.tar.gz"
-      sha256 "7e843ed4c2d8958db1499db448961bde99197f2204c8e1a30e401d992cf7f755"
+      url "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_linux_amd64.tar.gz"
+      sha256 "6f6317c7eaf56b94992bbbe77b2e0024f5f0d9bf2615cd907bbbc49b4da1d4f5"
       define_method(:install) do
         bin.install "astro"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_linux_arm64.tar.gz"
-      sha256 "6868b035cfe7aa0f7af5cbf534ac2572b2acee0150c2a49992e34bdad5c03e24"
+      url "https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_linux_arm64.tar.gz"
+      sha256 "f9c2ab79a88d4cfae55f2ab6c50ad3374d7173d3497f4c96f0f7adaa0f621104"
       define_method(:install) do
         bin.install "astro"
       end
